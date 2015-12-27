@@ -5,7 +5,7 @@ Example:  `"playing": {`
 
 The command name is what users will type to trigger a command. It **MUST NOT** contain spaces.
 
-### Description and Usage #
+### Description #
 Example: `desc: "Set what the bot is playing. Leave empty for random.",`
 
 This will be shown when a user sends the `help` command. It should be brief but informative. **This is required**.
