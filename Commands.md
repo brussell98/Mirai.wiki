@@ -18,11 +18,19 @@ Announce a message to everyone in a server.
 Gets info on a server or user.
 #### `choose <option>, <option>, [option], [option]`
 Makes a choice for you.
-#### ``
-.
-#### ``
-.
-#### More in progress
+#### `newvote <topic>`
+Start a vote.
+#### `vote <+/->`
+Vote on the topic.
+#### `endvote`
+End the vote a display results.
+#### `ask [question]`
+Ask the bot question and get an answer (8ball).
+#### `anime <search>`
+Get info on an anime from MAL.
+#### `db-query <count/print/author/server/channel> <term>`
+Search the message logs. Print will print 10 messages containing `<term>`.
+#### `More in progress`
 
 ### Moderation Commands `_command`#
 ---
@@ -34,4 +42,4 @@ Prints stats on the bot.
 Cleans the specified amount of messages from the bot.
 #### `playing [game]`
 Changes what the bot is playing. Leave empty for random.
-#### More in progress
+#### `More in progress`
