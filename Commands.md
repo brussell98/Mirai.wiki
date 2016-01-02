@@ -1,4 +1,4 @@
-### Normal Comamnds `]command`#
+### Normal Comamnds `]command <required> [optional]>`#
 ---
 #### `]help [command]`
 DM's you a list of commands or information on a command.
@@ -34,7 +34,7 @@ Search the message logs. Print will print 10 messages containing `<term>`.
 Flips a coin.
 #### `More in progress`
 
-### Moderation Commands `_command`#
+### Moderation Commands `_command <required> [optional]>`#
 ---
 #### `_leaves`
 Leaves the server.
