@@ -42,4 +42,6 @@ Prints stats on the bot.
 Cleans the specified amount of messages from the bot.
 #### `playing [game]`
 Changes what the bot is playing. Leave empty for random.
+#### `giveperm <level> <@user>`
+Gives the user the specified perm level. Must be below yours (2 for server owners).
 #### `More in progress`
