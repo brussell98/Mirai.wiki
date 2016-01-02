@@ -20,7 +20,7 @@ In the example there is an optional parameter `game` because the command does no
 ### Permission level #
 Example: `permLevel: 1,`
 
-This allows you to restrict commands to certain users with permission. The format I use by default is: `0: normal user/guest`, `1: trusted user/moderator`, and `2: admin`. **This is required**.
+This allows you to restrict commands to certain users with permission. The format I use by default is: `0: normal user/guest`, `1: trusted user/moderator`, and `2: admin`.
 
 Users with an id not defined in the `permissions.json` file will be given a permission level of `0`.
 
