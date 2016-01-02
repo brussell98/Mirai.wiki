@@ -34,6 +34,7 @@ Search the message logs. Print will print 10 messages containing `<term>`.
 Flips a coin.
 #### `More in progress`
 
+---
 ### Moderation Commands `_command <required> [optional]>`#
 ---
 #### `_help [command]`
