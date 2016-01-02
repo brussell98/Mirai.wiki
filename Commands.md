@@ -36,6 +36,8 @@ Flips a coin.
 
 ### Moderation Commands `_command <required> [optional]>`#
 ---
+#### `_help [command]`
+DM's you a list of commands or information on a command.
 #### `_leaves`
 Leaves the server.
 #### `_stats [-ls (servers)] [-lc (channels)]`
