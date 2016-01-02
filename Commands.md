@@ -30,6 +30,8 @@ Ask the bot question and get an answer (8ball).
 Get info on an anime from MAL.
 #### `db-query <count/print/author/server/channel> <term>`
 Search the message logs. Print will print 10 messages containing `<term>`.
+#### `coinflip`
+Flips a coin.
 #### `More in progress`
 
 ### Moderation Commands `_command`#
