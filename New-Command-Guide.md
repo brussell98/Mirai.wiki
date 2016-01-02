@@ -38,8 +38,8 @@ Put together it should look like this:
 	    permLevel: 1,
 	    usage: "[game]",
 	    process: function (bot, msg, suffix) {
-			suffix ? bot.setPlayingGame(games[Math.floor(Math.random() * (games.length - 1))]) : bot.setPlayingGame(suffix);
-			console.log('[info]', "" + msg.author.username + " set the playing status to: " + bot.user.game);
+			suffix ? bot.setPlayingGame(games[Math.floor(Math.random() * (games.length))]) : bot.setPlayingGame(suffix);
+			logger.log("info", "" + msg.author.username + " set the playing status to: " + suffix);
 	    }
     },
 
