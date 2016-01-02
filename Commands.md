@@ -1,49 +1,49 @@
 ### Normal Comamnds `]command`#
 ---
-#### `help [command]`
+#### `]help [command]`
 DM's you a list of commands or information on a command.
-#### `ping`
+#### `]ping`
 Check if the bot is working.
-#### `joins <invite link> [-a (announce)]`
+#### `]joins <invite link> [-a (announce)]`
 Joins the server.
-#### `about`
+#### `]about`
 Get info about the bot.
-#### `letsplay [game]`
+#### `]letsplay [game]`
 Ask everyone if they want to play a game.
-#### `roll [(rolls)d(sides)]`
+#### `]roll [(rolls)d(sides)]`
 Rolls a die.
-#### `announce <message>`
+#### `]announce <message>`
 Announce a message to everyone in a server.
-#### `info [user]`
+#### `]info [user]`
 Gets info on a server or user.
-#### `choose <option>, <option>, [option], [option]`
+#### `]choose <option>, <option>, [option], [option]`
 Makes a choice for you.
-#### `newvote <topic>`
+#### `]newvote <topic>`
 Start a vote.
-#### `vote <+/->`
+#### `]vote <+/->`
 Vote on the topic.
-#### `endvote`
+#### `]endvote`
 End the vote a display results.
-#### `ask [question]`
+#### `]ask [question]`
 Ask the bot question and get an answer (8ball).
-#### `anime <search>`
+#### `]anime <search>`
 Get info on an anime from MAL.
-#### `db-query <count/print/author/server/channel> <term>`
+#### `]db-query <count/print/author/server/channel> <term>`
 Search the message logs. Print will print 10 messages containing `<term>`.
-#### `coinflip`
+#### `]coinflip`
 Flips a coin.
 #### `More in progress`
 
 ### Moderation Commands `_command`#
 ---
-#### `leaves`
+#### `_leaves`
 Leaves the server.
-#### `stats [-ls (servers)] [-lc (channels)]`
+#### `_stats [-ls (servers)] [-lc (channels)]`
 Prints stats on the bot.
-#### `clean <amount>`
+#### `_clean <amount>`
 Cleans the specified amount of messages from the bot.
-#### `playing [game]`
+#### `_playing [game]`
 Changes what the bot is playing. Leave empty for random.
-#### `giveperm <level> <@user>`
+#### `_giveperm <level> <@user>`
 Gives the user the specified perm level. Must be below yours (2 for server owners).
 #### `More in progress`
