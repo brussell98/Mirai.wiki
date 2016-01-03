@@ -1,6 +1,8 @@
 ---
 ### Normal Comamnds `]command <required> [optional]>`#
 ---
+#### `@Bot-chan Text`
+Talk to the bot.
 #### `]help [command]`
 DM's you a list of commands or information on a command.
 #### `]ping`
