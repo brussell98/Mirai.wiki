@@ -11,7 +11,6 @@
 | `]about`|Get info about the bot.|
 | `]letsplay [game]`|Ask everyone if they want to play a game.|
 | `]roll [(rolls)d(sides)]`|Rolls a die.|
-| `]announce <message>`|Announce a message to everyone in a server.|
 | `]info [user]`|Gets info on a server or user.|
 | `]choose <option>, <option>, [option], [option]`|Makes a choice for you.|
 | `]newvote <topic>`|Start a vote.|
@@ -35,4 +34,5 @@
 |`_clean <amount>`|Cleans the specified amount of messages from the bot.|
 |`_playing [game]`|Changes what the bot is playing. Leave empty for random.|
 |`_giveperm <level> <@user>`|Gives the user the specified perm level. Must be below yours (2 for server owners).|
+|`_announce <message>`|Allows the bot owner to send a message to the servers the bot is in.|
 |`More in progress`|
