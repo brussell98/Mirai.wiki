@@ -16,7 +16,7 @@
 | `]newvote <topic>`|Start a vote.|
 | `]vote <+/->`|Vote on the topic.|
 | `]endvote`|End the vote a display results.|
-| `]ask [question]`|Ask the bot question and get an answer (8ball).|
+| `]8ball [question]`|Ask the magic 8ball.|
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]db-query <count/print/author/server/channel> <term>`|Search the message logs. Print will print 10 messages containing `<term>`.|
