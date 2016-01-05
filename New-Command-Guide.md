@@ -17,13 +17,6 @@ This is used to show users how to properly execute a command. The format is `[op
 
 In the example there is an optional parameter `game` because the command does not require a suffix input.
 
-### Permission level #
-Example: `permLevel: 1,`
-
-This allows you to restrict commands to certain users with permission. The format I use by default is: `0: normal user/guest`, `1: trusted user/moderator`, and `2: admin`.
-
-Users with an id not defined in the `permissions.json` file will be given a permission level of `0`.
-
 ### Process #
 Example: `process: function (bot, msg, suffix) {`
 
@@ -46,7 +39,7 @@ Put together it should look like this:
 ---
 ## Tips and Things to Remember #
 
-- Want to get `desc` `usage` or `permLevel` inside of the process? Use `this.desc`.
+- Want to get `desc` or `usage` inside of the process? Use `this.desc`.
 - Remember that if there isn't another command listed after this one the last `}` *shouldn't* have a comma after it.
 - Try to include error messages and improper usage messages. You can call `bot.sendMessage(msg, correctUsage("command name"));` to tell the sender the correct usage.
 - Please check to make sure you have an equal amount of `{(`s and `)}`s. Any good text editor will highlight the pair when you select one.
