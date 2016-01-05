@@ -19,7 +19,6 @@
 | `]8ball [question]`|Ask the magic 8ball.|
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
-| `]db-query <count/print/author/server/channel> <term>`|Search the message logs. Print will print 10 messages containing `<term>`.|
 | `]coinflip`|Flips a coin.|
 | `More in progress`|
 
@@ -30,9 +29,8 @@
 |----|----|
 |`_help [command]`|DM's you a list of commands or information on a command.|
 |`_leaves`|Leaves the server.|
-|`_stats [-ls (servers)] [-lc (channels)]`|Prints stats on the bot.|
+|`_stats [-ls (servers)]`|Prints stats on the bot.|
 |`_clean <amount>`|Cleans the specified amount of messages from the bot.|
 |`_playing [game]`|Changes what the bot is playing. Leave empty for random.|
-|`_giveperm <level> <@user>`|Gives the user the specified perm level. Must be below yours (2 for server owners).|
 |`_announce <message>`|Allows the bot owner to send a message to the servers the bot is in.|
 |`More in progress`|
