@@ -20,6 +20,7 @@
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]coinflip`|Flips a coin.|
+| `]osusig <osu username> [bg color in hex]`|Generates and sends an osu! signature in chat|
 | `More in progress`|
 
 ---
