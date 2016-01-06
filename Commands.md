@@ -21,8 +21,10 @@
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]coinflip`|Flips a coin.|
 | `]osusig <osu username> [bg color in hex]`|Generates and sends an osu! signature in chat|
-|``||
-|``||
+| `]avatar`|Get a user's avatar|
+| `]rps <rock/paper/scissors>`|Play RPS with the bot|
+| `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
+| `]google <search>`|Let me google that for you|
 | `More in progress`|
 
 ---
