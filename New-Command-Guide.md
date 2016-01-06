@@ -3,7 +3,7 @@
 ### Command Name #
 Example:  `"playing": {`
 
-The command name is what users will type to trigger a command. It **MUST NOT** contain spaces.
+The command name is what users will type to trigger a command. It **MUST NOT** contain spaces and must be lowercase.
 
 ### Description #
 Example: `desc: "Set what the bot is playing. Leave empty for random.",`
