@@ -28,6 +28,13 @@
 | `More in progress`|
 
 ---
+### Music Commands `]play command <required> [optional]`#
+---
+|Command|Description|
+|----|----|
+|`In`|Development|
+
+---
 ### Moderation Commands `_command <required> [optional]`#
 ---
 |Command|Description|
