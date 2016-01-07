@@ -17,6 +17,11 @@ This is used to show users how to properly execute a command. The format is `[op
 
 In the example there is an optional parameter `game` because the command does not require a suffix input.
 
+### Delete Command #
+Example: `deleteCommand: true,`
+
+If this is set to true, the message that triggered the command will be deleted.
+
 ### Process #
 Example: `process: function (bot, msg, suffix) {`
 
@@ -28,7 +33,7 @@ Put together it should look like this:
 
     "playing": {
 	    desc: "Set what the bot is playing. Leave empty for random.",
-	    permLevel: 1,
+	    deleteCommand: true,
 	    usage: "[game]",
 	    process: function (bot, msg, suffix) {
 			suffix ? bot.setPlayingGame(games[Math.floor(Math.random() * (games.length))]) : bot.setPlayingGame(suffix);
