@@ -36,6 +36,6 @@
 |`_leaves`|Leaves the server.|
 |`_stats [-ls (servers)]`|Prints stats on the bot.|
 |`_clean <amount>`|Cleans the specified amount of messages from the bot.|
-|`_playing [game]`|Changes what the bot is playing. Leave empty for random.|
+|`_playing [game]`|Changes what the bot is playing. Leave empty for random. *Note: if this is abused I will make it bot owner only.*|
 |`_announce <message>`|Allows the bot owner to send a message to the servers the bot is in.|
 |`More in progress`|
