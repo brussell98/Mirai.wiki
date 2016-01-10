@@ -25,6 +25,7 @@
 | `]rps <rock/paper/scissors>`|Play RPS with the bot|
 | `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
 | `]google <search>`|Let me google that for you|
+| `]botserver`|Invite for the bot's server|
 | `More in progress`|
 
 ---
