@@ -10,7 +10,8 @@
 | `]joins <invite link> [invite link] [-a (announce)]`|Joins the server.|
 | `]about`|Get info about the bot.|
 | `]letsplay [game]`|Ask everyone if they want to play a game.|
-| `]roll [(rolls)d(sides)]`|Rolls a die.|
+| `]dice [(rolls)d(sides)]`|Rolls a die.|
+| `]roll [max]`|Rolls a random number between 1-100 or 1-[max]|
 | `]info [user]`|Gets info on a server or user.|
 | `]choose <option>, <option>, [option], [option]`|Makes a choice for you.|
 | `]newvote <topic>`|Start a vote.|
