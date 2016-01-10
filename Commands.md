@@ -34,7 +34,7 @@
 |Command|Description|
 |----|----|
 |`]osu sig <username> [color in hex]`|Generate an osu signature|
-|`]osu user`|Indev|
+|`]osu user <username>`|Get stats on a user|
 |`]osu best`|Indev|
 |`]osu recent`|Indev|
 ---
