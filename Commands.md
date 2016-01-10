@@ -21,7 +21,6 @@
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]coinflip`|Flips a coin.|
-| `]osusig <osu username> [bg color in hex]`|Generates and sends an osu! signature in chat|
 | `]avatar`|Get a user's avatar|
 | `]rps <rock/paper/scissors>`|Play RPS with the bot|
 | `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
@@ -29,6 +28,15 @@
 | `]botserver`|Invite for the bot's server|
 | `More in progress`|
 
+---
+### Osu! Commands `]osu command <required> [optional]`#
+---
+|Command|Description|
+|----|----|
+|`]osu sig <username> [color in hex]`|Generate an osu signature|
+|`]osu user`|Indev|
+|`]osu best`|Indev|
+|`]osu recent`|Indev|
 ---
 ### Music Commands `]play command <required> [optional]`#
 ---
