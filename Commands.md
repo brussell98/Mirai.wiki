@@ -4,7 +4,7 @@
 
 | Command| Description|
 |---------|----------|
-| `@Bot-chan Text`| Talk to the bot (cleverbot).
+| `@Bot-chan Text`| Talk to the bot (cleverbot) (doesn't work in DMs).
 | `]help [command]`| DM's you a list of commands or information on a command.|
 | `]ping`|Check if the bot is working.|
 | `]joins <invite link> [invite link] [-a (announce)]`|Joins the server.|
