@@ -33,10 +33,10 @@
 ---
 |Command|Description|
 |----|----|
-|`]osu sig <username> [color in hex]`|Generate an osu signature|
-|`]osu user <username>`|Get stats on a user|
-|`]osu best`|Indev|
-|`]osu recent`|Indev|
+|`]osu sig [username] [color in hex]`|Generate an osu signature|
+|`]osu user [username]`|Get stats on a user|
+|`]osu best [username]`|Get a user's top 5 plays|
+|`]osu recent [username]`|Get a user's 5 most recent plays|
 ---
 ### Music Commands `]play command <required> [optional]`#
 ---
