@@ -1,5 +1,7 @@
+[v Examples Below v](https://github.com/brussell98/BrussellBot/wiki/Commands#examples)
+
 ---
-### Normal Comamnds `]command <required> [optional]`#
+### Normal Commands `]command <required> [optional]`#
 ---
 
 | Command| Description|
@@ -21,7 +23,7 @@
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]coinflip`|Flips a coin.|
-| `]avatar`|Get a user's avatar|
+| `]avatar <@suername>`|Get a user's avatar|
 | `]rps <rock/paper/scissors>`|Play RPS with the bot|
 | `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
 | `]google <search>`|Let me google that for you|
@@ -57,3 +59,32 @@
 |`_playing [game]`|Changes what the bot is playing. Leave empty for random. *Note: if this is abused I will make it bot owner only.*|
 |`_announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
 |`More in progress`|
+
+---
+### Examples
+---
+|Command|Explanation|
+|---|---|
+|@Bot-chan What's up?|Ask the bot "What's up?"|
+|]help choose|Get info on the choose command|
+|]joins https://discord.gg/0kvLlwb7slG3XCCQ -a|join BrussellBot and announce in #general|
+|]letsplay CS:GO|The bot will ask if anyone wants to play "CS:GO"|
+|]dice 2d12|Roll 2 12-sided dice|
+|]roll 200|Pick a random number between 1-200|
+|]info @brussell98|Get info on brussell98|
+|]choose sleep, pc games|Make a choice between sleep and video games|
+|]newvote Should we play Insurgency|Create a new vote asking if we should play Insurgency|
+|]vote +|Vote yes|
+|]8ball Will we win the next match?|Ask the magic 8ball if we will win|
+|]anime ERASED|Get MAL info on ERASED|
+|]manga hero academia|Get MAL info on My Hero Academia|
+|]avatar @brussell98|Get a link to brussell98's avatar|
+|]rps rock|Play RPS with the bot|
+|]weather new york,us|Get weather for New York|
+|]google how to not be an idiot|LMGTFY "how to not be an idiot"|
+|]osu sig Cookiezi|Get an osu signature for Cookiezi|
+|]osu best Cookiezi|Get Cookiezi's top 5 plays|
+|_stats -ls|Show bot's stats and list all servers|
+|_clean 10|Delete the previous 10 bot messages|
+|_playing with fire|Set the bot's playing status to "with fire"|
+|_announce We've added Bot-chan to our sevrer|Announce "We've added Bot-chan to our sevrer" to all members of the server|
