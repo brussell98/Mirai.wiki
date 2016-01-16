@@ -15,7 +15,8 @@
 | `]dice [(rolls)d(sides)]`|Rolls a die.|
 | `]roll [max]`|Rolls a random number between 1-100 or 1-[max]|
 | `]info [user]`|Gets info on a server or user.|
-| `]choose <option>, <option>, [option], [option]`|Makes a choice for you.|
+| `]choose <option>, <option>, ...`|Makes a choice for you.|
+| `]strawpoll <option>, <option>, ...`|Create a strawpoll.|
 | `]newvote <topic>`|Start a vote.|
 | `]vote <+/->`|Vote on the topic.|
 | `]endvote`|End the vote a display results.|
@@ -28,6 +29,7 @@
 | `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
 | `]google <search>`|Let me google that for you|
 | `]botserver`|Invite for the bot's server|
+| `]numberfacts [number]`|Get facts on a number.|
 | `More in progress`|
 
 ---
@@ -58,6 +60,7 @@
 |`_prune <1-100>`|Removes the specified number of messages from chat|
 |`_playing [game]`|Changes what the bot is playing. Leave empty for random. *Note: if this is abused I will make it bot owner only.*|
 |`_announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
+|`_changelog`|Get the 2 most recent changelog entries.|
 |`More in progress`|
 
 ---
