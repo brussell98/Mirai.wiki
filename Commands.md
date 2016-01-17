@@ -58,7 +58,7 @@
 |`_stats [-ls (servers)]`|Prints stats on the bot.|
 |`_clean <1-100>`|Cleans the specified amount of messages from the bot.|
 |`_prune <1-100>`|Removes the specified number of messages from chat|
-|`_playing [game]`|Changes what the bot is playing. Leave empty for random. *Note: if this is abused I will make it bot owner only.*|
+|`_playing [game]`|Refresh the bot's playing game. Bot-owner can do custom games.|
 |`_announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
 |`_changelog`|Get the 2 most recent changelog entries.|
 |`More in progress`|
