@@ -4,10 +4,13 @@ Some features require the `manageMessages` permission
 
 # Running your own version
 
-1. Local   
-    - Python
-    - Visual Studio
-    - Nodejs
+1. [Local](#local-windows)   
+    - [Python](#download-python-27x)
+    - [Visual Studio](#download-visual-studio)
+    - [Node.js](#download-nodejs)
+    - [BrussellBot](#download-and-install-brussellbot)
+2. Heroku
+    - WIP
 
 ---
 
