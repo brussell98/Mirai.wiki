@@ -1,30 +1,24 @@
-## Anatomy of a command object
+# Anatomy of a command object
 
 ### Command Name #
-Example:  `"playing": {`
-
+Example:  `"playing": {`   
 The command name is what users will type to trigger a command. It **MUST NOT** contain spaces and must be lowercase.
 
 ### Description #
-Example: `desc: "Set what the bot is playing. Leave empty for random.",`
-
+Example: `desc: "Set what the bot is playing. Leave empty for random.",`   
 This will be shown when a user sends the `help` command. It should be brief but informative. **This is required**.
 
 ### Usage #
-Example: `usage: "[game]",`
-
-This is used to show users how to properly execute a command. The format is `[optional]` and `<required>`. The command prefix and name will be automatically inserted before this when shown. If your command does not have a suffix this can be excluded.
-
-In the example there is an optional parameter `game` because the command does not require a suffix input.
+Example: `usage: "[game]",`   
+This is used to show users how to properly execute a command. The format is `[optional]` and `<required>`. The command prefix and name will be automatically inserted before this when shown. **This is required**, so if there is no suffix just leave the quotes empty.   
+In the example there is an optional parameter `game` because the command does not *require* a suffix input.
 
 ### Delete Command #
-Example: `deleteCommand: true,`
-
+Example: `deleteCommand: true,`   
 If this is set to true, the message that triggered the command will be deleted.
 
 ### Process #
-Example: `process: function (bot, msg, suffix) {`
-
+Example: `process: function (bot, msg, suffix) {`   
 This contains the code for the command, you're on your own from here. `bot` contains the client the bot is using. `msg` is the message object that was sent and determined to be a command. `suffix` contains everything after the first space. It is not required if there is no suffix used in the command.
 
 ### All together now! #
