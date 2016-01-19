@@ -42,3 +42,4 @@ Put together it should look like this:
 - Remember that if there isn't another command listed after this one the last `}` *shouldn't* have a comma after it.
 - Try to include error messages and improper usage messages. You can call `bot.sendMessage(msg, correctUsage("command name"));` to tell the sender the correct usage.
 - Please check to make sure you have an equal amount of `{(`s and `)}`s. Any good text editor will highlight the pair when you select one.
+- Don't want your command to be listed by `help`? Add the `shouldDisplay: false,` property to it.
