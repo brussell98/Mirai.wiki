@@ -1,4 +1,4 @@
-# Use my version of the bot
+# Using my version of the bot
 Go to [Carbon's Bot list](https://www.carbonitex.net/discord/bots.php) and invite the bot.   
 Some features require the `manageMessages` permission
 
