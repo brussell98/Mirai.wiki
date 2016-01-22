@@ -24,7 +24,7 @@
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]coinflip`|Flips a coin.|
-| `]avatar <@suername>`|Get a user's avatar|
+| `]avatar <@username>`|Get a user's avatar|
 | `]rps <rock/paper/scissors>`|Play RPS with the bot|
 | `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
 | `]google <search>`|Let me google that for you|
