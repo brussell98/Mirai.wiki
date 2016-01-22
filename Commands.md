@@ -58,8 +58,8 @@
 |`_leaves`|Leaves the server.|
 |`_stats [-ls (servers)]`|Prints stats on the bot.|
 |`_clean <1-100>`|Cleans the specified amount of messages from the bot.|
-|`_prune <1-100>`|Removes the specified number of messages from chat|
-|`_playing [game]`|Refresh the bot's playing game. Bot-owner can do custom games.|
+|`_prune <1-100> [term]`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
+|`_playing [game]`|Bot-owner can use this to set the bot's game.|
 |`_announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
 |`_changelog`|Get the 2 most recent changelog entries.|
 |`More in progress`|
