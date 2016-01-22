@@ -92,3 +92,4 @@
 |_clean 10|Delete the previous 10 bot messages|
 |_playing with fire|Set the bot's playing status to "with fire"|
 |_announce We've added Bot-chan to our sevrer|Announce "We've added Bot-chan to our sevrer" to all members of the server|
+|_prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
