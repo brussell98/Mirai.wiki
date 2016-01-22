@@ -16,10 +16,9 @@
 | `]roll [max]`|Rolls a random number between 1-100 or 1-[max]|
 | `]info [user]`|Gets info on a server or user.|
 | `]choose <option>, <option>, ...`|Makes a choice for you.|
+| `]lotto end | enter | new [max entries] [-noautoend] | <mentions to pick from> (pick from the users mentioned)`|Lotteries.|
 | `]strawpoll <option>, <option>, ...`|Create a strawpoll.|
-| `]newvote <topic>`|Start a vote.|
-| `]vote <+/->`|Vote on the topic.|
-| `]endvote`|End the vote a display results.|
+| `]vote +/- | new <topic> | end`|Vote on the topic. Start a vote. End a vote|
 | `]8ball [question]`|Ask the magic 8ball.|
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
@@ -77,8 +76,9 @@
 |]roll 200|Pick a random number between 1-200|
 |]info @brussell98|Get info on brussell98|
 |]choose sleep, pc games|Make a choice between sleep and video games|
-|]newvote Should we play Insurgency|Create a new vote asking if we should play Insurgency|
+|]vote new Should we play Insurgency|Create a new vote asking if we should play Insurgency|
 |]vote +|Vote yes|
+|]lotto new 3 -noautoend|Create a new lottery that can be entered 3 times per-user that won't auto-end|
 |]8ball Will we win the next match?|Ask the magic 8ball if we will win|
 |]anime ERASED|Get MAL info on ERASED|
 |]manga hero academia|Get MAL info on My Hero Academia|
