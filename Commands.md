@@ -11,7 +11,7 @@
 | `]ping`|Check if the bot is working.|
 | `]joins <invite link> [invite link] [-a (announce)]`|Joins the server.|
 | `]about`|Get info about the bot.|
-| `]letsplay [game]`|Ask everyone if they want to play a game.|
+| `]letsplay [game]`|Ask everyone if they want to play a game. Will use @eveyone on small servers|
 | `]dice [(rolls)d(sides)]`|Rolls a die.|
 | `]roll [max]`|Rolls a random number between 1-100 or 1-[max]|
 | `]info [user]`|Gets info on a server or user.|
