@@ -30,6 +30,7 @@
 | `]botserver`|Invite for the bot's server|
 | `]numberfacts [number]`|Get facts on a number.|
 | `]catfacts`|Your healthy dose of cat facts.|
+| `]ratewaifu`|I'll rate your waifu. Uses complex logic based on contests. Also works for users. DISCLAIMER: The scores given by the Bot are entirely accurate.|
 | `More in progress`|
 
 ---
