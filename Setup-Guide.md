@@ -35,7 +35,7 @@ Now install. This will take a long time.
 
 ### Download Node.js
 Node.js is what will be used to run the bot.   
-Download Node.js [from the website](https://nodejs.org/en/). I would recommend the `LTS` version but `v5.X.X` works too.
+Download Node.js [from the website](https://nodejs.org/en/). I would recommend  getting version `5.X.X`.
 ### Install Node.js
 Open the Node.js Setup.   
 In the options, make sure `Node.js runtime` `npm package manager` and `Add to PATH` are enabled.
@@ -54,3 +54,5 @@ In the command prompt type `npm install`. If you finished all of the above you s
 
 The bot should now be ready!   
 Run the .bat file or open a command window in the folder and type `node BrussellBot.js --harmony` to start the bot.
+
+(If you get an error saying `Logging in... DEBUG direct API login, cached token was unavailable. Disconnected from Discord.` change `is_heroku_version` in the config file to `false`)
