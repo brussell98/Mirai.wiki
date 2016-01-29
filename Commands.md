@@ -23,7 +23,7 @@
 | `]anime <search>`|Get info on an anime from MAL.|
 | `]manga <search>`|Get info on a manga from MAL.|
 | `]coinflip`|Flips a coin.|
-| `]avatar @username OR username`|Get a user's avatar. Can use a comma to separate usernames.|
+| `]avatar [@username OR username]`|Get a user's avatar. Can use a comma to separate usernames.|
 | `]rps <rock/paper/scissors>`|Play RPS with the bot|
 | `]weather <either city or zip code, can include country code ex:"new york,us">`|Fetch the weather|
 | `]google <search>`|Let me google that for you|
@@ -70,13 +70,13 @@
 |Command|Explanation|
 |---|---|
 |@Bot-chan What's up?|Ask the bot "What's up?"|
-|]help choose|Get info on the choose command|
+|]help osu|Get info on the `osu` command|
 |]joins https://discord.gg/0kvLlwb7slG3XCCQ -a|join BrussellBot and announce in #general|
 |]letsplay CS:GO|The bot will ask if anyone wants to play "CS:GO"|
 |]dice 2d12|Roll 2 12-sided dice|
 |]roll 200|Pick a random number between 1-200|
-|]info @brussell98|Get info on brussell98|
-|]choose sleep, pc games|Make a choice between sleep and video games|
+|]info brussell98|Get info on brussell98|
+|]choose sleep, avatar|Make a choice between sleep and avatar|
 |]vote new Should we play Insurgency|Create a new vote asking if we should play Insurgency|
 |]vote +|Vote yes|
 |]lotto new 3 -noautoend|Create a new lottery that can be entered 3 times per-user that won't auto-end|
@@ -86,11 +86,11 @@
 |]avatar @brussell98|Get a link to brussell98's avatar|
 |]rps rock|Play RPS with the bot|
 |]weather new york,us|Get weather for New York|
-|]google how to not be an idiot|LMGTFY "how to not be an idiot"|
+|]google How much is 2+2|LMGTFY "How much is 2+2"|
 |]osu sig Cookiezi|Get an osu signature for Cookiezi|
 |]osu best Cookiezi|Get Cookiezi's top 5 plays|
 |_stats -ls|Show bot's stats and list all servers|
 |_clean 10|Delete the previous 10 bot messages|
-|_playing with fire|Set the bot's playing status to "with fire"|
-|_announce We've added Bot-chan to our sevrer|Announce "We've added Bot-chan to our sevrer" to all members of the server|
+|_playing with fire|Set the bot's playing status to "with fire" (Bot Owner)|
+|_announce We added a bot to our server|Announce "We added a bot to our server" to all members of the server|
 |_prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
