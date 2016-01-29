@@ -56,7 +56,7 @@
 |----|----|
 |`_help [command]`|DM's you a list of commands or information on a command.|
 |`_leaves`|Leaves the server.|
-|`_stats [-ls (servers)]`|Prints stats on the bot.|
+|`_stats`|Prints stats on the bot.|
 |`_clean <1-100>`|Cleans the specified amount of messages from the bot.|
 |`_prune <1-100> [term]`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
 |`_playing [game]`|Bot-owner can use this to set the bot's game.|
@@ -89,7 +89,6 @@
 |]google How much is 2+2|LMGTFY "How much is 2+2"|
 |]osu sig Cookiezi|Get an osu signature for Cookiezi|
 |]osu best Cookiezi|Get Cookiezi's top 5 plays|
-|_stats -ls|Show bot's stats and list all servers|
 |_clean 10|Delete the previous 10 bot messages|
 |_playing with fire|Set the bot's playing status to "with fire" (Bot Owner)|
 |_announce We added a bot to our server|Announce "We added a bot to our server" to all members of the server|
