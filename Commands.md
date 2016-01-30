@@ -58,7 +58,7 @@
 |`_leaves`|Leaves the server.|
 |`_stats`|Prints stats on the bot.|
 |`_clean <1-100>`|Cleans the specified amount of messages from the bot.|
-|`_prune <1-100> [term]`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
+|`_prune <1-100> [term] | <1-100> user <username>`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
 |`_playing [game]`|Bot-owner can use this to set the bot's game.|
 |`_announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
 |`_changelog`|Get the 2 most recent changelog entries.|
@@ -93,3 +93,4 @@
 |_playing with fire|Set the bot's playing status to "with fire" (Bot Owner)|
 |_announce We added a bot to our server|Announce "We added a bot to our server" to all members of the server|
 |_prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
+|_prune 15 user Brussell|Remove 10 messages from the user `Brussell`|
