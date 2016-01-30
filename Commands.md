@@ -9,7 +9,7 @@
 | `@Bot-chan Text`| Talk to the bot (cleverbot) (doesn't work in DMs).
 | `]help [command]`| DM's you a list of commands or information on a command.|
 | `]ping`|Check if the bot is working.|
-| `]joins <invite link> [invite link] [-a (announce)]`|Joins the server.|
+| `]join <invite link(s)> [-a (announce)]`|Joins the server.|
 | `]about`|Get info about the bot.|
 | `]letsplay [game]`|Ask everyone if they want to play a game. Will use @eveyone on small servers|
 | `]dice [(rolls)d(sides)]`|Rolls a die.|
@@ -71,7 +71,7 @@
 |---|---|
 |@Bot-chan What's up?|Ask the bot "What's up?"|
 |]help osu|Get info on the `osu` command|
-|]joins https://discord.gg/0kvLlwb7slG3XCCQ -a|join BrussellBot and announce in #general|
+|]join https://discord.gg/0kvLlwb7slG3XCCQ -a|join BrussellBot and announce in #general|
 |]letsplay CS:GO|The bot will ask if anyone wants to play "CS:GO"|
 |]dice 2d12|Roll 2 12-sided dice|
 |]roll 200|Pick a random number between 1-200|
