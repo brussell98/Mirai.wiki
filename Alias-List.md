@@ -1,0 +1,27 @@
+|Command|Aliases|
+|---|---|
+|help|h|
+|botserver|server|
+|ping|p|
+|join|j, joins|
+|letsplay|lp, play|
+|info|i|
+|choose|c, pick|
+|vote|v|
+|coinflip|coin, flip|
+|strawpoll|straw, poll|
+|8ball|8, ball|
+|weather|w|
+|google|g, lmgtfy|
+|numberfacts|num, number|
+|catfacts|cat, meow|
+|ratewaifu|r, rate, waifu|
+|----------|-----------------------|
+|help|h|
+|stats|s, stat|
+|playing|play|
+|clean|c|
+|prune|p|
+|leave|l, leaves|
+|announce|ann, a|
+|changelog|change, logs, changelogs|
