@@ -46,8 +46,8 @@
 ### Music Commands `]play command <required> [optional]`#
 ---
 |Command|Description|
-|----|----|
-|`In`|Development|
+|----|
+|Honestly you're better off running Rhino's music bot.|
 
 ---
 ### Moderation Commands `_command <required> [optional]`#
@@ -55,7 +55,7 @@
 |Command|Description|
 |----|----|
 |`_help [command]`|DM's you a list of commands or information on a command.|
-|`_leaves`|Leaves the server.|
+|`_leave`|Leaves the server.|
 |`_stats`|Prints stats on the bot.|
 |`_clean <1-100>`|Cleans the specified amount of messages from the bot.|
 |`_prune <1-100> [term] | <1-100> user <username>`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
