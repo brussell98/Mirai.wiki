@@ -45,9 +45,7 @@
 ---
 ### Music Commands `]play command <required> [optional]`#
 ---
-|Command|Description|
-|----|
-|Honestly you're better off running Rhino's music bot.|
+Honestly you're better off running Rhino's music bot. It's pretty good.
 
 ---
 ### Moderation Commands `_command <required> [optional]`#
