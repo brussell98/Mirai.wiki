@@ -14,7 +14,7 @@
 |weather|w|
 |google|g, lmgtfy|
 |numberfacts|num, number|
-|catfacts|cat, meow|
+|catfacts|cat, meow, neko|
 |ratewaifu|r, rate, waifu|
 |----------|-----------------------|
 |help|h|
