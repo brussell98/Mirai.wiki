@@ -6,6 +6,7 @@
 |join|j, joins|
 |letsplay|lp, play|
 |info|i|
+|avatar|a|
 |choose|c, pick|
 |vote|v|
 |coinflip|coin, flip|
