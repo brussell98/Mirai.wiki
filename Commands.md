@@ -92,3 +92,5 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |_announce We added a bot to our server|Announce "We added a bot to our server" to all members of the server|
 |_prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
 |_prune 15 user Brussell|Remove 10 messages from the user `Brussell`|
+
+> Want your own command? I take steam games as ~~bribes~~ donations.
