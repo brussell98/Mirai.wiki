@@ -48,7 +48,7 @@
 Honestly you're better off running Rhino's music bot. It's pretty good.
 
 ---
-### Moderation Commands `_command <required> [optional]`#
+### Moderation Commands `}command <required> [optional]`#
 ---
 |Command|Description|
 |----|----|
