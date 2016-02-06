@@ -28,4 +28,4 @@
 |changelog|change, logs, changelogs|
 |color|rolec, rolecolor
 |givecolor|gc, setcolor|
-|removecolor|rmcolor, takecolor, rc|
+|removecolor|rmcolor, takecolor, rc, deletecolor|
