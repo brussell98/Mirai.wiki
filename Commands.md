@@ -61,6 +61,8 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |`}announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
 |`}changelog`|Get the 2 most recent changelog entries.|
 |`}color <role name> <hex color>|Change a role's color to anything (except 000000).|
+|`}givecolor <@users> <color as hex>`|Give a user a new color.|
+|`}removecolor <@users> <color as hex>`|Remove a user's color.|
 |`More in progress`|
 
 ---
@@ -94,5 +96,6 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |}prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
 |}prune 15 user Brussell|Remove 10 messages from the user `Brussell`|
 |}color Admins 87D916|Sets the role `Admins` to a green color|
+|}givecolor @Brussell @Yuta #ABCDEF|Changes the mentioned user's color to #ABCDEF|
 
 > Want your own command? I take steam games as ~~bribes~~ donations.
