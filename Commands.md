@@ -62,7 +62,7 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |`}changelog`|Get the 2 most recent changelog entries.|
 |`}color <role name> <hex color>|Change a role's color to anything (except 000000).|
 |`}givecolor <@users> <color as hex>`|Give a user a new color.|
-|`}removecolor <@users> <color as hex>`|Remove a user's color.|
+|`}removecolor clean | @users | #hexcolor`|Clean unused colors | Remove a user's color | Remove a color.|
 |`More in progress`|
 
 ---
@@ -97,5 +97,8 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |}prune 15 user Brussell|Remove 10 messages from the user `Brussell`|
 |}color Admins 87D916|Sets the role `Admins` to a green color|
 |}givecolor @Brussell @Yuta #ABCDEF|Changes the mentioned user's color to #ABCDEF|
+|}removecolor @Brussell|Removes Brussell's color|
+|}removecolor #abcdef|Remove the color abcdef|
+|}removecolor clean|Delete unused colors|
 
 > Want your own command? I take steam games as ~~bribes~~ donations.
