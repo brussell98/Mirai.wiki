@@ -26,3 +26,6 @@
 |leave|l, leaves|
 |announce|ann, a|
 |changelog|change, logs, changelogs|
+|color|rolec, rolecolor
+|givecolor|gc, setcolor|
+|removecolor|rmcolor, takecolor, rc|
