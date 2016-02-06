@@ -52,14 +52,15 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 ---
 |Command|Description|
 |----|----|
-|`_help [command]`|DM's you a list of commands or information on a command.|
-|`_leave`|Leaves the server.|
-|`_stats`|Prints stats on the bot.|
-|`_clean <1-100>`|Cleans the specified amount of messages from the bot.|
-|`_prune <1-100> [term] | <1-100> user <username>`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
-|`_playing [game]`|Bot-owner can use this to set the bot's game.|
-|`_announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
-|`_changelog`|Get the 2 most recent changelog entries.|
+|`}help [command]`|DM's you a list of commands or information on a command.|
+|`}leave`|Leaves the server.|
+|`}stats`|Prints stats on the bot.|
+|`}clean <1-100>`|Cleans the specified amount of messages from the bot.|
+|`}prune <1-100> [term] | <1-100> user <username>`|Removes the specified number of messages from chat. Can specify only messages with `term`.|
+|`}playing [game]`|Bot-owner can use this to set the bot's game.|
+|`}announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
+|`}changelog`|Get the 2 most recent changelog entries.|
+|`}color <role name> <hex color>|Change a role's color to anything (except 000000).|
 |`More in progress`|
 
 ---
@@ -87,10 +88,11 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |]google How much is 2+2|LMGTFY "How much is 2+2"|
 |]osu sig Cookiezi|Get an osu signature for Cookiezi|
 |]osu best Cookiezi|Get Cookiezi's top 5 plays|
-|_clean 10|Delete the previous 10 bot messages|
-|_playing with fire|Set the bot's playing status to "with fire" (Bot Owner)|
-|_announce We added a bot to our server|Announce "We added a bot to our server" to all members of the server|
-|_prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
-|_prune 15 user Brussell|Remove 10 messages from the user `Brussell`|
+|}clean 10|Delete the previous 10 bot messages|
+|}playing with fire|Set the bot's playing status to "with fire" (Bot Owner)|
+|}announce We added a bot to our server|Announce "We added a bot to our server" to all members of the server|
+|}prune 10 Han Solo|Remove `10` messages containing `Han Solo`|
+|}prune 15 user Brussell|Remove 10 messages from the user `Brussell`|
+|}color Admins 87D916|Sets the role `Admins` to a green color|
 
 > Want your own command? I take steam games as ~~bribes~~ donations.
