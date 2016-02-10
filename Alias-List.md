@@ -2,6 +2,7 @@
 |---|---|
 |help|h|
 |botserver|server|
+|id|myid|
 |ping|p|
 |join|j, joins|
 |letsplay|lp, play|
