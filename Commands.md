@@ -8,6 +8,7 @@
 |---------|----------|
 | `@Bot-chan Text`| Talk to the bot (cleverbot) (doesn't work in DMs).
 | `]help [command]`| DM's you a list of commands or information on a command.|
+| `]id ["channel"]`|Get your ID (or the channel's).|
 | `]ping`|Check if the bot is working.|
 | `]join <invite link(s)> [-a (announce)]`|Joins the server.|
 | `]about`|Get info about the bot.|
@@ -72,6 +73,7 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |---|---|
 |@Bot-chan What's up?|Ask the bot "What's up?"|
 |]help osu|Get info on the `osu` command|
+|]id channel|Get the ID of the channel the message is sent in|
 |]join https://discord.gg/0kvLlwb7slG3XCCQ -a|join BrussellBot and announce in #general|
 |]letsplay CS:GO|The bot will ask if anyone wants to play "CS:GO"|
 |]dice 2d12|Roll 2 12-sided dice|
