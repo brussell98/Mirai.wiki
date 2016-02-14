@@ -1,6 +1,6 @@
 |Command|Aliases|
 |---|---|
-|help|h|
+|help|h, commands|
 |botserver|server|
 |id|myid|
 |ping|p|
@@ -30,3 +30,4 @@
 |color|rolec, rolecolor
 |givecolor|gc, setcolor|
 |removecolor|rmcolor, takecolor, rc, deletecolor|
+|settings|config|
