@@ -9,6 +9,7 @@
 | `@Bot-chan Text`| Talk to the bot (cleverbot) (doesn't work in DMs).
 | `]help [command]`| DM's you a list of commands or information on a command.|
 | `]id ["channel"]`|Get your ID (or the channel's).|
+| `]beep`|boop|
 | `]ping`|Check if the bot is working.|
 | `]join <invite link(s)> [-a (announce)]`|Joins the server.|
 | `]about`|Get info about the bot.|
@@ -31,7 +32,7 @@
 | `]botserver`|Invite for the bot's server|
 | `]numberfacts [number]`|Get facts on a number.|
 | `]catfacts`|Your healthy dose of cat facts.|
-| `]ratewaifu`|I'll rate your waifu. Uses complex logic based on contests. Also works for users. DISCLAIMER: The scores given by the Bot are entirely accurate.|
+| `]ratewaifu`|I'll rate your waifu. Uses complex logic based on contests and user stats. Also works for users. DISCLAIMER: The scores given by the Bot are entirely accurate.|
 | `More in progress`|
 
 ---
@@ -43,10 +44,6 @@
 |`]osu user [username]`|Get stats on a user|
 |`]osu best [username]`|Get a user's top 5 plays|
 |`]osu recent [username]`|Get a user's 5 most recent plays|
----
-### Music Commands `]play command <required> [optional]`#
----
-Honestly you're better off running Rhino's music bot. It's pretty good.
 
 ---
 ### Moderation Commands `}command <required> [optional]`#
@@ -64,6 +61,7 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |`}color <role name> <hex color>|Change a role's color to anything (except 000000).|
 |`}givecolor <@users> <color as hex>`|Give a user a new color.|
 |`}removecolor clean | @users | #hexcolor`|Clean unused colors | Remove a user's color | Remove a color.|
+|`}settings <enable | disable | welcomemsg | init> <command | message>`|Bot settings for the server.|
 |`More in progress`|
 
 ---
@@ -102,5 +100,7 @@ Honestly you're better off running Rhino's music bot. It's pretty good.
 |}removecolor @Brussell|Removes Brussell's color|
 |}removecolor #abcdef|Remove the color abcdef|
 |}removecolor clean|Delete unused colors|
+|}settings enable banalerts|Enable Ban Alerts for the server|
+|}settings welcomemsg Hey there $USER$! Check out #rules|Set the welcome message|
 
 > Want your own command? I take steam games as ~~bribes~~ donations.
