@@ -62,6 +62,8 @@
 |`}givecolor <@users> <color as hex>`|Give a user a new color.|
 |`}removecolor clean | @users | #hexcolor`|Clean unused colors | Remove a user's color | Remove a color.|
 |`}settings <enable | disable | welcomemsg | init> <command | message>`|Bot settings for the server.|
+|`}kick <@users> [message]`|Kick the users and send them the message.|
+|`}ban <@users> [message]`|Ban the users and send them the message. Also remove their messages from the past day.|
 |`More in progress`|
 
 ---
@@ -102,5 +104,6 @@
 |}removecolor clean|Delete unused colors|
 |}settings enable banalerts|Enable Ban Alerts for the server|
 |}settings welcomemsg Hey there $USER$! Check out #rules|Set the welcome message|
+|}kick @Brussell ayy lmao|Will kick Brussell and send them the message `ayy lmao`|
 
 > Want your own command? I take steam games as ~~bribes~~ donations.
