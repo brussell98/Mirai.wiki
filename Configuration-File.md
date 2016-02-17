@@ -12,7 +12,7 @@ Set this to the prefix that commands will use. It must be **one** in length
 Set this to the prefix mod commands will use. It must be **one** in length
 
 `"non_essential_event_listeners": true,`   
-Turn this off if you don't want to track things like `serverNewMember` `channelUpdated` `userUpdated` `userBanned` etc   
+Turn this off if you don't want to track things like `serverNewMember` `channelUpdated` `userBanned` etc   
 `false` = off `true` = on
 
 `"log_presence": false,`   
@@ -26,6 +26,7 @@ Show discord.js debug lines
 `"show_warn": false,`   
 Show discord.js warn lines   
 `false` = off `true` = on
+
 `"admin_id": 95286900801146880,`   
 Set this to your id. To find this type `@yourname` in Discord and then put a `\` before it like so: `\@brussell98`
 
