@@ -19,8 +19,20 @@ Turn this off if you don't want to track things like `serverNewMember` `channelU
 Turn this on if you want the bot to log presence changes (online, offline, idle, playing a game)   
 `false` = off `true` = on
 
+`"debug": false,`   
+Show discord.js debug lines
+`false` = off `true` = on
+
+`"show_warn": false,`   
+Show discord.js warn lines   
+`false` = off `true` = on
 `"admin_id": 95286900801146880,`   
 Set this to your id. To find this type `@yourname` in Discord and then put a `\` before it like so: `\@brussell98`
+
+`"send_mentions": true,`   
+Have the bot PM you when you are mentioned. Follows this format:   
+`Server > User: Message`   
+`false` = off `true` = on
 
 `"greet_new_members": false,`   
 Disable new user greetings everywhere   
