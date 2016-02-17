@@ -8,9 +8,10 @@ Some features require the `manageMessages` permission
     - [Python](#download-python-27x)
     - [Visual Studio](#download-visual-studio)
     - [Node.js](#download-nodejs)
+    - [Git](#download-git)
     - [BrussellBot](#download-and-install-brussellbot)
 2. Heroku
-    - WIP
+    - Someone could right this for me I don't feel like it
 
 ---
 
@@ -40,6 +41,9 @@ Download Node.js [from the website](https://nodejs.org/en/). I would recommend  
 Open the Node.js Setup.   
 In the options, make sure `Node.js runtime` `npm package manager` and `Add to PATH` are enabled.
 After that install Node.js.
+
+### Download Git
+And install it. The website is http://git-scm.com and make sure you choose for command promt.
 
 ### Download and Install BrussellBot
 Next you'll need to download the bot and configure it.   
