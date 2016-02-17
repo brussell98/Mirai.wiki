@@ -33,7 +33,7 @@ Put together it should look like this:
 	    desc: "Set what the bot is playing. Leave empty for random.",
 	    deleteCommand: true,
 	    usage: "[game]",
-            cooldown: 20,
+	    cooldown: 20,
 	    process: function (bot, msg, suffix) {
 			(!suffix) ? bot.setPlayingGame(games[Math.floor(Math.random() * (games.length))]) : bot.setPlayingGame(suffix);
 			console.log(msg.author.username + " set the playing status to: " + suffix);
