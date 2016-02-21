@@ -43,7 +43,7 @@ In the options, make sure `Node.js runtime` `npm package manager` and `Add to PA
 After that install Node.js.
 
 ### Download Git
-And install it. The website is http://git-scm.com and make sure you choose for command promt.
+And install it. The website is http://git-scm.com and make sure you choose "for command prompt".
 
 ### Download and Install BrussellBot
 Next you'll need to download the bot and configure it.   
@@ -60,3 +60,33 @@ The bot should now be ready!
 Run the .bat file or open a command window in the folder and type `node BrussellBot.js --harmony` to start the bot.
 
 (If you get an error saying `Logging in... DEBUG direct API login, cached token was unavailable. Disconnected from Discord.` change `is_heroku_version` in the config file to `false`)
+
+---
+
+## Heroku
+
+### Install the Heroku Toolbelt
+Get it from [here](https://toolbelt.heroku.com/), using the installer for your operating system. Make sure to run `heroku login` from the command line and enter your credentials.
+### Get the latest version of the bot
+Either clone this repo (`git clone https://github.com/brussell98/BrussellBot.git` from the command line) or get the latest download from the [releases page](https://github.com/brussell98/BrussellBot/releases/latest).
+
+### Install [Node.js](#download-nodejs), [Python 2.7.X](#download-python-27x), and [Git](#download-git)
+If you're using Linux, follow the instructions for installing Node.js [here](https://nodejs.org/en/download/package-manager/), following the instructions for `5.x` versions. Also if using Linux, find instructions to install Python and Git for your distro and follow them.
+
+### Install dependencies
+#### Windows
+`Shift-RightClick` in the folder that you downloaded and select `Open command window here`. Then type `npm install` and hit `Enter`.
+#### Linux
+`cd` to where you cloned the GitHub repo and type `sudo npm install`. This will take a while.
+
+### Get the bot up and running
+1. Edit `bot/config.json` to your liking, using the guide [here](https://github.com/brussell98/BrussellBot/wiki/Configuration-File). **Make sure to leave `is_heroku_version` as `false`!**
+2. Type `heroku create`, which will create a new application with a random name. If you want to specify a name, type `heroku create your-name-here`. If it gives some error about it not being a git repository (if you downloaded BrussellBot from the releases page), type `git init` and then `heroku create` again.
+3. To make sure that the changes you made to `bot/config.json` are included, type `git add .` and `git commit -m "Added credentials"`, with the latter command mentioning edits. If it gives an error about CRLF being replaced by LF or vice versa, type `git config --global core.autocrlf false` and hit Enter, then try again. If you get something asking about who you are, type `git config --global user.name "your name here"` and `git config --global user.email "your email here"`, then type `git commit --amend --reset-author` and save the file that pops up.
+4. Send the changes off to Heroku by typing `git push heroku master`. Follow the output of that command and make sure that the deploy is successful.
+5. Type `heroku run bash` and you should be presented with a command line. Paste in the following and hit `Enter/Return`:
+```sh
+( node BrussellBot.js --harmony ) <&- >bot.log & # Thanks to http://is.gd/zWyRZi for the syntax
+```
+6. Type `exit` in the Heroku command line from the previous step.
+7. **Done!** Make sure to test the bot out with a couple commands, including both normal and administrative.
