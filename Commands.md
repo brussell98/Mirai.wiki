@@ -58,7 +58,7 @@
 |`}playing [game]`|Bot-owner can use this to set the bot's game.|
 |`}announce <message>`|Broadcast a message to all users in a server. Bot owners can do this in a DM to announce to all servers.|
 |`}changelog`|Get the 2 most recent changelog entries.|
-|`}color <role name> <hex color>|Change a role's color to anything (except 000000).|
+|`}color <role name> <hex color>`|Change a role's color to anything (except 000000).|
 |`}givecolor <@users> <color as hex>`|Give a user a new color.|
 |`}removecolor clean | @users | #hexcolor`|Clean unused colors | Remove a user's color | Remove a color.|
 |`}settings <enable | disable | welcomemsg | init> <command | message>`|Bot settings for the server.|
