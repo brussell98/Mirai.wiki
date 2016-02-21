@@ -10,7 +10,7 @@ Some features require the `manageMessages` permission
     - [Node.js](#download-nodejs)
     - [Git](#download-git)
     - [BrussellBot](#download-and-install-brussellbot)
-2. [Heroku[(#heroku)
+2. [Heroku](#heroku)
     - ~~Someone could right this for me I don't feel like it~~ Done!
 
 ---
