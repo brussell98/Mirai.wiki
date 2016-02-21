@@ -107,5 +107,3 @@
 |}settings enable banalerts|Enable Ban Alerts for the server|
 |}settings welcomemsg Hey there $USER$! Check out #rules|Set the welcome message|
 |}kick @Brussell ayy lmao|Will kick Brussell and send them the message `ayy lmao`|
-
-> Want your own command? I take steam games as ~~bribes~~ donations.
