@@ -1,11 +1,11 @@
 [v Examples Below v](https://github.com/brussell98/BrussellBot/wiki/Commands#examples)
 
 ---
-### Normal Commands `]command <required> [optional]`#
+### Normal Commands `]command <required> [optional]`
 ---
 
 | Command| Description|
-|---------|----------|
+|--------|------------|
 | `@Bot-chan Text`| Talk to the bot (cleverbot) (doesn't work in DMs).
 | `]help [command]`| DM's you a list of commands or information on a command.|
 | `]id ["channel"]`|Get your ID (or the channel's).|
@@ -36,20 +36,20 @@
 | `More in progress`|
 
 ---
-### Osu! Commands `]osu command <required> [optional]`#
+### Osu! Commands `]osu command <required> [optional]`
 ---
 |Command|Description|
-|----|----|
+|-------|-----------|
 |`]osu sig [username] [color in hex]`|Generate an osu signature|
 |`]osu user [username]`|Get stats on a user|
 |`]osu best [username]`|Get a user's top 5 plays|
 |`]osu recent [username]`|Get a user's 5 most recent plays|
 
 ---
-### Moderation Commands `}command <required> [optional]`#
+### Moderation Commands `}command <required> [optional]`
 ---
 |Command|Description|
-|----|----|
+|-------|-----------|
 |`}help [command]`|DM's you a list of commands or information on a command.|
 |`}leave`|Leaves the server.|
 |`}stats`|Prints stats on the bot.|
@@ -62,15 +62,17 @@
 |`}givecolor <@users> <color as hex>`|Give a user a new color.|
 |`}removecolor clean | @users | #hexcolor`|Clean unused colors | Remove a user's color | Remove a color.|
 |`}settings <enable | disable | welcomemsg | init> <command | message>`|Bot settings for the server.|
+|`}settings check`|Check the current server settings.|
 |`}kick <@users> [message]`|Kick the users and send them the message.|
 |`}ban <@users> [message]`|Ban the users and send them the message. Also remove their messages from the past day.|
-|`More in progress`|
+|`}ignore`|Ignores the current channel|
+|`}unignore`|Stops ignoring the current channel|
 
 ---
 ### Examples
 ---
 |Command|Explanation|
-|---|---|
+|-------|-----------|
 |@Bot-chan What's up?|Ask the bot "What's up?"|
 |]help osu|Get info on the `osu` command|
 |]id channel|Get the ID of the channel the message is sent in|
