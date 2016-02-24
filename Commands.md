@@ -81,7 +81,7 @@
 |]dice 2d12|Roll 2 12-sided dice|
 |]roll 200|Pick a random number between 1-200|
 |]info brussell98|Get info on brussell98|
-|]choose sleep, avatar|Make a choice between sleep and avatar|
+|]choose sleep, anime|Make a choice between sleep and anime|
 |]vote new Should we play Insurgency|Create a new vote asking if we should play Insurgency|
 |]vote +|Vote yes|
 |]lotto new 3 -noautoend|Create a new lottery that can be entered 3 times per-user that won't auto-end|
