@@ -49,8 +49,8 @@ Set this to your MyAnimeList username if you want to use the `anime` and `manga`
 `"mal_pass": "",`   
 Set this to your MyAnimeList password
 
-`"is_heroku_version": true,`   
-`true` if running on heroku with certain config options in the environment variables
+`"use_env": true,`   
+`true` if you want to store credentials in process.env
 
 `"weather_api_key": "",`   
 Your API key for OpenWeatherMap if you want `weather`
