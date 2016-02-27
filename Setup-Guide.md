@@ -66,7 +66,7 @@ Run the .bat file or open a command window in the folder and type `node Brussell
 ### Install the Heroku Toolbelt
 Get it from [here](https://toolbelt.heroku.com/), using the installer for your operating system. Make sure to run `heroku login` from the command line and enter your credentials.
 ### Get the latest version of the bot
-Either clone this repo (`git clone -b public --single-branch https://github.com/brussell98/BrussellBot.git BrussellBot-public` from the command line) or get the latest download from the [releases page](https://github.com/brussell98/BrussellBot/releases/latest).
+Either clone this repo (`git clone -b public --single-branch https://github.com/brussell98/BrussellBot.git` from the command line) or get the latest download from the [releases page](https://github.com/brussell98/BrussellBot/releases/latest).
 
 ### Install [Node.js](#download-nodejs), [Python 2.7.X](#download-python-27x), and [Git](#download-git)
 If you're using Linux, follow the instructions for installing Node.js [here](https://nodejs.org/en/download/package-manager/), following the instructions for `5.x` versions. Also if using Linux, find instructions to install Python and Git for your distro and follow them.
