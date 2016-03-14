@@ -82,9 +82,22 @@ If you're using Linux, follow the instructions for installing Node.js [here](htt
 2. Type `heroku create`, which will create a new application with a random name. If you want to specify a name, type `heroku create your-name-here`. If it gives some error about it not being a git repository (if you downloaded BrussellBot from the releases page), type `git init` and then `heroku create` again.
 3. To make sure that the changes you made to `bot/config.json` are included, type `git add .` and `git commit -m "Added credentials"`, with the latter command mentioning edits. If it gives an error about CRLF being replaced by LF or vice versa, type `git config --global core.autocrlf false` and hit Enter, then try again. If you get something asking about who you are, type `git config --global user.name "your name here"` and `git config --global user.email "your email here"`, then type `git commit --amend --reset-author` and save the file that pops up.
 4. Send the changes off to Heroku by typing `git push heroku master`. Follow the output of that command and make sure that the deploy is successful.
-5. Type `heroku run bash` and you should be presented with a command line. Paste in the following and hit `Enter/Return`:
-```sh
-( node BrussellBot.js --harmony ) <&- >bot.log & # Thanks to http://is.gd/zWyRZi for the syntax
+5. It seems that the deploy only works for an hour before logging out. Time to fix that. Copy the below code snippet and paste it into the bottom of `BrussellBot.js`:
+```node
+var http = require("http");
+    setInterval(function() {
+        http.get("http://sheltered-river-1376.herokuapp.com"); // insert your application's URL here
+    }, 1320000); //every 22 minutes to keep the bot from sleeping which breaks it
 ```
-6. Type `exit` in the Heroku command line from the previous step.
-7. **Done!** Make sure to test the bot out with a couple commands, including both normal and administrative.
+6. Next, create a file called `index.js` with the following code in it:
+```node
+var http = require("http");
+
+http.createServer(function(request, response) {
+  response.writeHead(200, {"Content-Type": "text/plain"});
+  response.write("Hello World");
+  response.end();
+}).listen(80);
+```
+7. `git add .`, `git commit -m "added index.js, keepalive script"`, `git push heroku master`, and you're...
+8. **Done!** Make sure to test the bot out with a couple commands, including both normal and administrative.
