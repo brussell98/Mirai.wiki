@@ -25,7 +25,7 @@ Enable all of the options. Most importantly the "Add python.exe to Path" one:
 Then install it and close the installer
 
 ### Download Visual Studio 
-**This step isn't needed unless you are using voice**   
+**This step isn't needed unless you added voice support**   
 Next we need to download Visual Studio because it has a C++ compiler.   
 Go to [the Microsoft Visual Studio website](https://www.visualstudio.com/en-us/visual-studio-homepage-vs.aspx "Visual Studio") and click `Download Community 2015`.
 ### Install Visual Studio
@@ -36,7 +36,7 @@ Now install. This will take a long time.
 
 ### Download Node.js
 Node.js is what will be used to run the bot.   
-Download Node.js [from the website](https://nodejs.org/en/). I would recommend getting version `5.X.X`.
+Download [Node.js 6.X from the website](https://nodejs.org/en/).
 ### Install Node.js
 Open the Node.js Setup.   
 In the options, make sure `Node.js runtime` `npm package manager` and `Add to PATH` are enabled.
