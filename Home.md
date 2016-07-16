@@ -1,3 +1,3 @@
-##### Welcome to the BrussellBot wiki!
+### Welcome to the MiraiBot wiki!
 
-Find documentation on setting up the bot and modifying it here
+This wiki is currently under development.
