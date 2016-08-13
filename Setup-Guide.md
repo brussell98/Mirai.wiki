@@ -2,6 +2,7 @@
 Go to [Carbon's Bot list](https://www.carbonitex.net/discord/bots.php) and invite the bot.   
 
 # Running your own version
+# OUTDATED (WRITTEN FOR V2)
 
 1. [Local](#local-windows)   
     - [Python](#download-python-27x)
@@ -10,7 +11,7 @@ Go to [Carbon's Bot list](https://www.carbonitex.net/discord/bots.php) and invit
     - [Git](#download-git)
     - [BrussellBot](#download-and-install-brussellbot)
 2. [Heroku](#heroku)
-    - ~~Someone could right this for me I don't feel like it~~ Done!
+    - ~~Someone could write this for me I don't feel like it~~ Done!
 
 ---
 
